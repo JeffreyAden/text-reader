@@ -1,0 +1,30 @@
+scenario-images/
+eval/images/
+eval/variants/
+eval/results-*.csv
+.env
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node.js
+node_modules/
+
+# macOS
+.DS_Store
+
+# Python virtual environments and cache
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
